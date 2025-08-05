@@ -1,0 +1,5 @@
+numero = int (input("Digite qual é a base do retangulo:"))
+numero_2 = int (input("Agora digite qual é a altura do retângulo:"))
+resultado_perímetro = int (2*(numero+numero_2))
+resultado_área = int (numero*numero_2)
+print (f"O perímetro do retângulo é {resultado_perímetro} e sua área é {resultado_área}")
